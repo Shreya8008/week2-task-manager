@@ -1,0 +1,264 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* ===== MAIN LAYOUT ===== */
+.main-layout {
+    display: flex;
+    height: 100vh;
+}
+
+/* ================================================= */
+/* ===== LEFT PANEL ===== */
+/* ================================================= */
+
+.left-panel {
+    flex: 1;
+    background: #4b5563;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.image-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ===== SLOGAN ===== */
+
+.slogan-top {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.slogan-top h2 {
+    font-size: 38px;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+.slogan-top .highlight {
+    color: #38bdf8;
+}
+
+.slogan-top p {
+    margin-top: 12px;
+    font-size: 17px;
+    color: #cbd5e1;
+}
+
+/* ===== IMAGE ===== */
+
+.image-wrapper img {
+    max-height: 60vh;
+    object-fit: contain;
+    filter: drop-shadow(0px 20px 40px rgba(0,0,0,0.6));
+}
+
+/* ================================================= */
+/* ===== RIGHT PANEL ===== */
+/* ================================================= */
+
+/* ================================================= */
+/* ===== RIGHT PANEL (OLD SIMPLE VERSION) ===== */
+/* ================================================= */
+
+.right-panel {
+    flex: 1;
+    background: #f3f4f6;   /* light grey like before */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.task-container {
+    width: 500px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+/* ===== HEADING ===== */
+
+.task-container h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+/* ===== FORM ===== */
+
+#taskForm {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#taskInput {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+#taskForm button {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#taskForm button:hover {
+    background: #2563eb;
+}
+
+/* ===== FILTER BUTTONS ===== */
+
+.filters {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.filters button {
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: none;
+    background: #0ea5b7;   /* teal like your screenshot */
+    color: white;
+    cursor: pointer;
+}
+
+.filters button:hover {
+    opacity: 0.9;
+}
+
+/* ===== TASK LIST ===== */
+
+#taskList {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 12px;
+    background: #f9fafb;
+    border-radius: 10px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.delete-btn {
+    background: #e5e7eb;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #d1d5db;
+}
+
+/* ===== STATS ===== */
+
+#taskStats {
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+/* ===== DARK MODE BUTTON ===== */
+
+#darkModeToggle {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(90deg, #2563eb, #3b82f6);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* ================================================= */
+/* ===== DARK MODE ===== */
+/* ================================================= */
+
+body.dark {
+    background: #0f172a;
+}
+
+body.dark .right-panel {
+    background: #1e293b;
+}
+
+body.dark .task-container {
+    background: #111827;
+    color: white;
+}
+
+body.dark #taskInput {
+    background: #1f2937;
+    color: white;
+    border: 1px solid #374151;
+}
+
+body.dark .filters button {
+    background: #1f2937;
+    color: white;
+    border: 1px solid #374151;
+}
+
+body.dark .task-item {
+    background: #1f2937;
+}
+
+/* ================================================= */
+/* ===== RESPONSIVE ===== */
+/* ================================================= */
+
+@media (max-width: 900px) {
+    .main-layout {
+        flex-direction: column;
+    }
+
+    .left-panel {
+        height: 45vh;
+    }
+
+    .right-panel {
+        height: 55vh;
+    }
+
+    body {
+        overflow: auto;
+    }
+
+    .slogan-top h2 {
+        font-size: 26px;
+    }
+}
